@@ -1,0 +1,81 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lovely Wishes for Mansi</title>
+    <link type="text/css" rel="stylesheet" href="./file/default.css">
+    <style>
+        #extra {
+            color: #fff;
+            font-size: larger;
+            font-weight: bolder;
+            line-height: 32px;
+            text-align: center;
+            margin-top: 120px;
+        }
+        .line {
+            margin: 20px 0;
+            animation: fadeInUp 1.5s ease-out forwards;
+            opacity: 0;
+        }
+        .line:nth-child(1) { animation-delay: 0.5s; }
+        .line:nth-child(2) { animation-delay: 1s; }
+        .line:nth-child(3) { animation-delay: 1.5s; }
+        .line:nth-child(4) { animation-delay: 2s; }
+        .line:nth-child(5) { animation-delay: 2.5s; }
+        .nav-link {
+            display: inline-block;
+            margin: 20px 10px 0;
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 18px;
+            transition: all 0.3s ease;
+        }
+        .nav-link:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 15px rgba(255,255,255,0.5);
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .nav-link.primary {
+            background: rgba(255,105,180,0.9);
+            color: #fff;
+            border: 2px solid #fff;
+        }
+        .nav-link.secondary {
+            background: rgba(0,0,0,0.4);
+            color: #fff;
+            border: 2px solid #fff;
+        }
+    </style>
+</head>
+<body>
+    <div id="main">
+        <audio autoplay="autoplay" loop controls style="position: absolute; left: 20px; top: 20px; z-index: 10;">
+            <source src="aud.mp3" type="audio/mp3">
+        </audio>
+        <div id="wrap">
+            <div id="text">
+                <div id="extra">
+                    <div class="line">Dear Mansi, your smile makes every moment shine brighter. ✨</div>
+                    <div class="line">You are the melody of my heart and the joy of my life. 🎶</div>
+                    <div class="line">May this year bring you beautiful surprises and endless love. 💐</div>
+                    <div class="line">Thank you for being my best friend, my love, and my forever. ❤️</div>
+                    <div class="line">I adore you more with every passing day. Happy birthday, my wifey! 🥰</div>
+                    <div class="line"><a class="nav-link primary" href="index.html">Back to Main</a><a class="nav-link secondary" href="wishes.html">Back to Wishes</a></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
